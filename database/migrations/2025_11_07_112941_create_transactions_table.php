@@ -13,6 +13,9 @@ return new class extends Migration
     {
         Schema::create('transactions', function (Blueprint $table) {
             $table->id();
+            $table->string('code');
+            $table->decimal('total_amount', 15, 2);
+            $table->integer('created_by');
             $table->timestamps();
         });
     }

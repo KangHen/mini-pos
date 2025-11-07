@@ -13,6 +13,11 @@ return new class extends Migration
     {
         Schema::create('transaction_items', function (Blueprint $table) {
             $table->id();
+            $table->integer('transaction_id');
+            $table->integer('product_id');
+            $table->integer('quantity');
+            $table->decimal('price', 15, 2);
+            $table->decimal('total_amount', 15, 2);
             $table->timestamps();
         });
     }
