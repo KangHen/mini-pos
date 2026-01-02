@@ -12,7 +12,8 @@ use Laravel\Fortify\TwoFactorAuthenticatable;
 class User extends Authenticatable
 {
     /** @use HasFactory<\Database\Factories\UserFactory> */
-    use HasFactory, Notifiable, TwoFactorAuthenticatable;
+    use HasFactory, Notifiable;
+    #use TwoFactorAuthenticatable;
 
     /**
      * The attributes that are mass assignable.

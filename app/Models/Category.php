@@ -14,6 +14,13 @@ class Category extends Model
         'created_by',
     ];
 
+    static public function booted()
+    {
+        static::creating(function ($category) {
+            $category->created_by = auth('web')->id();
+        });
+    }
+
     public function products(): HasMany
     {
         return $this->hasMany(Product::class);

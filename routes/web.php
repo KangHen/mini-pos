@@ -1,5 +1,8 @@
 <?php
 
+use App\Livewire\Pages\CategoryPage;
+use App\Livewire\Pages\ProductPage;
+use App\Livewire\Pages\TransactionPage;
 use Illuminate\Support\Facades\Route;
 use Laravel\Fortify\Features;
 use Livewire\Volt\Volt;
@@ -29,4 +32,8 @@ Route::middleware(['auth'])->group(function () {
             ),
         )
         ->name('two-factor.show');
+
+    Route::get('categories', CategoryPage::class)->name('category');
+    Route::get('products', ProductPage::class)->name('product');
+    Route::get('transactions', TransactionPage::class)->name('transaction');
 });

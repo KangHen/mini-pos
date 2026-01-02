@@ -1,14 +1,14 @@
 {
     "mcpServers": {
         "laravel-boost": {
-            "command": "/Users/mac/Library/Application Support/Herd/bin/php84",
+            "command": "/Users/mac/Library/Application Support/Herd/bin/php83",
             "args": [
                 "/Users/mac/Herd/scaleup-project/mini-pos/artisan",
                 "boost:mcp"
             ]
         },
         "herd": {
-            "command": "/Users/mac/Library/Application Support/Herd/bin/php84",
+            "command": "/Users/mac/Library/Application Support/Herd/bin/php83",
             "args": [
                 "/Applications/Herd.app/Contents/Resources/herd-mcp.phar"
             ],
